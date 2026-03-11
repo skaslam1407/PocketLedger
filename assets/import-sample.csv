@@ -1,0 +1,4 @@
+tx_date,type,amount,category,note,payment_mode,counterparty
+2026-03-01,credit,1200,Salary,March salary,bank,ACME Corp
+2026-03-02,debit,450,Groceries,Weekly groceries,card,SuperMart
+2026-03-03,debit,200,Transport,Fuel,upi,Fuel Pump
